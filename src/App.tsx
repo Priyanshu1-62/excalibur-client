@@ -1,7 +1,11 @@
+import { BrowserRouter } from "react-router-dom"
+import AppRouter from "./app/router/AppRouter"
 
 function App() {
   return (
-    <div className="text-2xl font-bold text-emerald-600">App</div>
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
   )
 }
 
